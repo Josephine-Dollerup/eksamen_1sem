@@ -1,0 +1,87 @@
+:root {
+  --h1-farve: #942328;
+  --baggrund: #f1ebde;
+  --morkeb: #0d133e;
+  --lyseb: #aebecf;
+  --orange: #c34c17;
+  --gron: #2c3516;
+  --bgtitel: rgba(241, 235, 222, 0.5);
+  --text: black;
+}
+
+/* FONT */
+h1 {
+  font-family: "Cormorant Infant", serif;
+  font-size: 4rem;
+  letter-spacing: 0.5rem;
+  text-align: center;
+  color: var(--h1-farve);
+}
+@media (min-width: 1000px) {
+  .h1_p {
+    font-size: 6rem;
+  }
+  .pil {
+    margin-left: 2rem;
+  }
+}
+
+h2 {
+  font-family: "Josefin Slab", serif;
+  font-weight: 300;
+  font-size: 4rem;
+}
+h3 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+}
+
+p {
+  font-family: "Barlow", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+body {
+  background-color: var(--baggrund);
+}
+.pil {
+  color: var(--orange);
+  margin-left: 1rem;
+}
+.pil:hover {
+  color: var(--gron);
+}
+
+.menu_btn {
+  background-color: var(--gron);
+  padding: 1rem 2rem;
+  text-decoration: none;
+  color: var(--orange);
+  cursor: pointer;
+  border: 2px solid var(--orange);
+}
+
+.menu_btn:hover {
+  color: var(--gron);
+  background-color: var(--orange);
+  border: 2px solid var(--gron);
+}
+.btn {
+  color: var(--gron);
+  background-color: var(--orange);
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+  border-radius: 10px;
+}
+/* Der skal display: inline block, fordi at de en a tag. hvis det ikke er på virker margin ikke. */
+
+.btn:hover {
+  background-color: var(--gron);
+  color: var(--orange);
+}

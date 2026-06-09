@@ -1,0 +1,559 @@
+/* reset */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* HEADER */
+.logo img {
+  width: 100px;
+  height: 100%;
+}
+header {
+  border-bottom: 2px solid black;
+}
+
+/* Sørg for at HELE din header/navigation har forret */
+header,
+nav {
+  z-index: 10;
+  /* gør min animationer ikke kommer ind over menu i både mobil og desktop */
+}
+
+/* FOOTER */
+.ikoner_footer a {
+  color: var(--baggrund);
+  font-size: 10px;
+}
+.ikoner_footer a:hover {
+  color: var(--orange);
+  font-size: 10px;
+}
+footer {
+  background-color: var(--morkeb);
+  color: var(--baggrund);
+  border-top: 2px solid black;
+  padding-inline: 1rem;
+}
+
+/********************************** FORSIDEN ********************/
+.grid_1-1 {
+  border: 2px solid var(--morkeb);
+}
+.titel_forside {
+  color: var(--h1-farve);
+  font-size: 5rem;
+  text-align: right;
+  letter-spacing: 0.5rem;
+}
+.h2_titel {
+  font-size: 1.5rem;
+  color: var(--h1-farve);
+  margin-right: 0.7rem;
+  font-weight: 600;
+}
+.h2_forside {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 300;
+}
+
+/* Projekter */
+.projekter_forside {
+  margin-block: 5rem;
+}
+.projekt_forside {
+  display: block; /* Gør linket til en boks, så border og margin virker korrekt */
+  border: 2px solid var(--orange);
+  padding: 10px;
+}
+
+.projekt_forside img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+.container {
+  margin: 0px 100px;
+}
+/* Mød mig */
+.mod_mig h2 {
+  margin-top: 4rem;
+  font-size: 3.5rem;
+  color: var(--morkeb);
+  text-align: center;
+}
+.mod_mig {
+  background-color: var(--lyseb);
+  text-align: left;
+  border-top: 2px solid var(--morkeb);
+  padding-bottom: 4rem;
+}
+
+.mod_mig img {
+  width: 50%;
+  height: auto;
+  margin-bottom: 2rem;
+  border: 2px solid var(--morkeb);
+  padding: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mod_mig p {
+  background-color: var(--baggrund);
+  border: 2px solid var(--morkeb);
+  margin-inline: 4.5rem;
+  padding-block: 1.5rem;
+  padding-inline: 2rem;
+  margin-bottom: 2rem;
+}
+.mod_mig .btn {
+  display: block;
+  width: 300px; /* Angiv en fast bredde */
+  margin: 0 auto; /* Centrerer elementet */
+  text-align: center;
+}
+/* desktop */
+@media (min-width: 1000px) {
+  .titel_forside {
+    font-size: 10rem;
+    letter-spacing: 1.5rem;
+  }
+  .h2_titel {
+    font-size: 2rem;
+    color: var(--h1-farve);
+  }
+  .h2_forside {
+    font-size: 7rem;
+  }
+  h3 {
+    font-size: 3rem;
+  }
+  .tekst {
+    background-color: var(--bgtitel);
+    margin-inline: auto;
+  }
+  /* projekter */
+  .projekter_forside {
+    margin-block: 10rem;
+  }
+  p {
+    font-size: 1.5rem;
+  }
+  .projekter_forside p {
+    font-size: 2rem;
+    margin-top: 1rem;
+    font-weight: 600;
+  }
+  /* mød mid */
+  .mod_mig h2 {
+    margin-top: 7rem;
+  }
+}
+
+/********************************** PROJEKTER ********************/
+/************* MOBIL *************/
+.h1_projekter {
+  margin-block: 8rem;
+  font-size: 5rem;
+  white-space: nowrap;
+}
+.projekter h2 {
+  margin-bottom: 3rem;
+  font-size: 3rem;
+  padding: 20px;
+  background-color: var(--orange);
+  border: 2px solid var(--morkeb);
+  box-shadow: 0px 10px 10px -6px var(--orange);
+}
+.projekter h3 {
+  font-size: 2rem;
+  margin-top: 2.5rem;
+}
+.projekter .btn {
+  margin-bottom: 2.5rem;
+}
+
+/* De forskellige projekter på projekt siden */
+.Projerkerne {
+  text-align: center;
+}
+
+/* projekt 1 */
+.projekt1 {
+  background-color: var(--lyseb);
+  width: 80%;
+  margin: 0 auto;
+  padding-inline: 3rem;
+  padding-block: 3rem;
+  justify-items: center;
+  margin-block: 3rem;
+}
+.img_p1 {
+  width: 300px;
+}
+
+.projekt1 h3 {
+  font-size: 3rem;
+}
+
+/* projekt 2 */
+.projekt2 {
+  background-color: var(--morkeb);
+  width: 80%;
+  margin: 0 auto;
+  padding-inline: 3rem;
+  padding-block: 3rem;
+  justify-items: center;
+  margin-block: 3rem;
+}
+.img_p2 {
+  width: 300px;
+}
+
+.projekt2 h3 {
+  font-size: 3rem;
+  color: var(--baggrund);
+}
+/* projekt 3 */
+.projekt3 {
+  background-color: var(--lyseb);
+  width: 80%;
+  margin: 0 auto;
+  padding-inline: 3rem;
+  padding-block: 3rem;
+  justify-items: center;
+  margin-block: 3rem;
+}
+.img_p3 {
+  width: 300px;
+}
+
+.projekt3 h3 {
+  font-size: 3rem;
+}
+
+/* projekt 4 */
+.projekt4 {
+  background-color: var(--morkeb);
+  width: 80%;
+  margin: 0 auto;
+  padding-inline: 3rem;
+  padding-block: 3rem;
+  justify-items: center;
+  margin-block: 3rem;
+}
+.img_p4 {
+  width: 300px;
+}
+
+.projekt4 h3 {
+  font-size: 3rem;
+  color: var(--baggrund);
+}
+/* projekt 5 */
+.projekt5 {
+  background-color: var(--lyseb);
+  width: 80%; /* lavet width: 80% for at den blå blok fulder 80 procent */
+  margin: 0 auto; /* 0 margin i top og bund, men det boksen bliver ført i midten og ikke ude i siden */
+  padding-inline: 3rem;
+  padding-block: 3rem;
+  justify-items: center; /* billedet kommer i midten */
+  margin-block: 3rem;
+}
+.img_p5 {
+  width: 300px;
+}
+
+.projekt5 h3 {
+  font-size: 3rem;
+}
+/* generalt billed style */
+.Projekt_ img {
+  border: 3px solid var(--orange);
+  padding: 20px;
+}
+/************* Desk *************/
+@media (min-width: 1000px) {
+  /* Det visuelle hieraki */
+  .h1_projekter {
+    margin-block: 8rem;
+    font-size: 6rem;
+  }
+  .p4_h1 {
+    margin-block: 8rem;
+  }
+  .projekter h2 {
+    font-size: 3.5rem;
+  }
+  .projekter h3 {
+    font-size: 3.5rem;
+  }
+  .projekter p {
+    text-align: left;
+  }
+
+  /* projekt 1 */
+  .projekt1 {
+    width: 50%; /* lavet width: 50% for at den blå  bok fulder 50 procent */
+  }
+
+  .img_p1 {
+    width: 600px;
+  }
+
+  /* projekt 2 */
+  .projekt2 {
+    width: 50%;
+  }
+  .img_p2 {
+    width: 600px;
+  }
+
+  /* projekt 3 */
+  .projekt3 {
+    width: 50%;
+  }
+  .img_p3 {
+    width: 600px;
+  }
+
+  /* projekt 4 */
+  .projekt4 {
+    width: 50%;
+  }
+  .img_p4 {
+    width: 600px;
+  }
+
+  /* projekt 5 */
+  .projekt5 {
+    width: 50%;
+  }
+  .img_p5 {
+    width: 600px;
+  }
+}
+
+/********************************** Projekt# ********************/
+/************* MOBIL *************/
+
+.h1_p {
+  margin-block: 5rem;
+  margin-inline: 3rem;
+}
+.p4_h1 {
+  font-size: 3rem;
+  margin-block: 5rem;
+}
+
+.opgaven {
+  padding-inline: 2rem;
+  background-color: var(--lyseb);
+  padding-bottom: 3rem;
+  border-top: 2px solid var(--morkeb);
+  border-bottom: 2px solid var(--morkeb);
+}
+.opgave_5 {
+  padding-inline: 2rem;
+  background-color: var(--lyseb);
+  padding-bottom: 3rem;
+  border-top: 2px solid var(--morkeb);
+  border-bottom: 2px solid black;
+}
+.Reflektion {
+  padding-inline: 1rem;
+  border-top: 2px solid var(--morkeb);
+  border-bottom: 2px solid var(--morkeb);
+}
+
+.Min_proces {
+  margin-inline: 2rem;
+  margin-block: 3rem;
+}
+.Min_proces-5 {
+  margin-inline: 2rem;
+  margin-block: 3rem;
+}
+
+.Reflektion,
+.Reflektion_2 {
+  background-color: var(--lyseb);
+  padding-inline: 2rem;
+}
+/************* Desk *************/
+@media (min-width: 1000px) {
+  .h1_p {
+    margin-block: 8rem;
+  }
+  .p4_h1 {
+    font-size: 5rem;
+    margin-block: 8rem;
+  }
+}
+/********************************** MØD MOD ********************/
+/************* MOBIL *************/
+/* titel og billedet */
+.grid1-1 {
+  background-color: var(--lyseb);
+}
+.grid1-1 img {
+  width: 80%;
+  margin: auto;
+  border: 2px solid var(--h1-farve);
+  padding: 20px;
+}
+.grid1-1 h1 {
+  font-size: 5rem;
+  padding-left: 20px;
+  text-align: left;
+}
+/* teksten om mig */
+.josephine_1-1 {
+  background-color: var(--orange);
+  padding-inline: 3rem;
+  padding-block: 5rem;
+}
+
+.del_1-modmig {
+  padding: 20px;
+  background-color: var(--baggrund);
+  border: 2px solid var(--morkeb);
+  /* Jeg har sat margin-left på, for at teksten kommer mere til højre */
+}
+.josephine_1-1 img {
+  width: 50%;
+  border: 2px solid var(--morkeb);
+  margin-bottom: 3rem;
+  margin-inline: auto;
+  padding: 20px;
+}
+.del_1-modmig h2 {
+  font-size: 3rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+/* teksten om erfaringer og kompentencer */
+.praktisk_info {
+  margin-inline: 4rem;
+  gap: 30px;
+  margin-bottom: 8rem;
+}
+.praktisk_info h2 {
+  font-size: 3rem;
+}
+.semester h3 {
+  font-size: 1.6rem;
+}
+.erfaringer {
+  padding-right: 10px;
+}
+.semester {
+  margin-top: 4rem;
+}
+.semester p {
+  font-weight: 300;
+  max-width: 600px;
+}
+
+/************* Desk *************/
+@media (min-width: 1000px) {
+  /* titel og billedet */
+  .grid1-1 {
+    padding-inline: 2rem;
+  }
+  .grid1-1 h1 {
+    max-width: min-content; /* gør alle orde lægger sig op af venstre side */
+    font-size: 10rem;
+  }
+  .grid1-1 img {
+    width: 70%;
+    padding: 20px;
+  }
+  /* hvem er jeg */
+  .josephine_1-1 img {
+    width: 70%;
+    margin: auto;
+  }
+
+  .del_1-modmig p {
+    padding: 30px;
+    max-width: 600px;
+  }
+}
+
+/* ANIMATIONER */
+/* En amination på at erfaring og semester slider in på hver sin siden */
+.erfaringer {
+  animation: appear-1 ease-out both;
+  animation-timeline: view();
+  animation-range: 10% 50%;
+  z-index: -1;
+}
+
+@keyframes appear-1 {
+  from {
+    opacity: 0;
+    translate: -5vw;
+  }
+  to {
+  }
+}
+
+.semester {
+  animation: appear-2 ease-out both;
+  animation-timeline: view();
+  animation-range: 10% 50%;
+}
+
+@keyframes appear-2 {
+  from {
+    opacity: 0;
+    translate: 5vw;
+  }
+}
+/* hvor jeg laver 5vw, ødelægger det ikke mit layout.*/
+
+/* scrollbar over menunen */
+html::before {
+  /* Jeg slipper for at lave et ekstra <div>- HTML-kode bare for at have en scroll-bar.*/
+  content: ""; /* Der bliver fortalt at lementet eksisterer, selvom der ikke skal stå nogen tekst indeni det. */
+  position: fixed; /* Gør baren bliver oppe i vinduet, bliver oppe øverstet i menuen i menuen */
+  inset: 0; /* Det strækker i udgangspunktet elementet ud, så det dækker hele skærmen, den blå steg skal kunne komme fra ventre til højre side af skærmen */
+  background-color: var(--morkeb);
+  block-size: 4px; /* min scrool bar et 4px tyk */
+  animation: site-progress linear both 2s; /* siteprogress er navnet på animationen*/
+  animation-timeline: scroll();
+  transform-origin: 0 0;
+  z-index: 1000;
+}
+
+@keyframes site-progress {
+  from {
+    scale: 0 1;
+  }
+}
+
+/* den orange farve rundt om billedet */
+.projekt_forside {
+  background-color: var(--orange);
+  display: block; /* Det sikrer, at der ikke kommer mærkelige huller i designet. */
+  overflow: hidden; /* Hvis billedet indeni skulle være større end boksen, bliver det skåret til, så det ikke stikker ud over kanterne. */
+}
+/* den orange farve over billedet */
+.projekt_forside img {
+  transition: opacity 0.3s ease; /* Gør overgangen glidende over 0.3 sekunder, og farven ikke bare popper frem*/
+  display: block; /* Det orange overlay dækker billedet præcist, eller kan der komme pixel huller */
+  width: 100%;
+}
+/* hover effekten på billedet */
+.projekt_forside:hover img {
+  opacity: 0.3; /* Jo lavere tal, jo mere tydelig er den orange farve */
+}
